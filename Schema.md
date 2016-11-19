@@ -11,4 +11,6 @@
         bill integer not null,
         timespan integer not null,
         amount double not null,
+
+        foreign key (bill) references Bill(id)
     );
